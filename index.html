@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Harish Seepathi Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { 
+      font-family: 'Segoe UI', Arial, sans-serif; 
+      margin: 0; 
+      padding: 0; 
+      background: #f9f9f9;
+    }
+    header { 
+      background-color: #3b5998; 
+      color: white; 
+      padding: 40px 0; 
+      text-align: center; 
+    }
+    nav {
+      background: #222;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 16px;
+      font-weight: 600;
+    }
+    nav a:hover { color: #ffd700; }
+    .container { 
+      max-width: 900px; 
+      margin: 30px auto; 
+      background: white; 
+      border-radius: 9px; 
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+      padding: 30px;
+    }
+    h2 { color: #3b5998; border-bottom: 1px solid #ececec; padding-bottom: 8px; margin-top: 32px;}
+    ul, ol { margin-left: 22px; }
+    .skills span { 
+      display: inline-block; 
+      background: #e8e8ff; 
+      color: #3b5998; 
+      margin: 4px 7px 4px 0;
+      padding: 6px 12px; 
+      border-radius: 12px; 
+      font-size: 15px;
+    }
+    .cert {
+      margin-top: 10px;
+      border-left: 4px solid #3b5998;
+      padding-left: 10px;
+      margin-bottom: 18px;
+    }
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+    }
+    .project {
+      background: #f4f6ff;
+      padding: 14px 16px;
+      border-radius: 8px;
+      flex: 1;
+      min-width: 250px;
+      box-shadow: 0 1px 3px rgba(80,80,120,0.06);
+    }
+    footer {
+      text-align: center;
+      background: #3b5998;
+      color: white;
+      margin-top: 30px;
+      padding: 15px 0;
+    }
+    @media (max-width: 768px) {
+      .projects { flex-direction: column; }
+      .container { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Harish Seepathi</h1>
+  <p>B.Tech, Electronics & Communication Engineering, NIT Warangal</p>
+  <p><b>Machine Learning Enthusiast | AWS Certified | MERN Developer</b></p>
+  <p>Contact: +91-8008488946</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certs">Certifications</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate and detail-oriented engineer with a B.Tech in Electronics & Communication from NIT Warangal. With hands-on experience in full-stack web development (MERN), database management, and a foundational background in Machine Learning and AWS Cloud, I am driven to solve real-world problems using technology.
+    </p>
+    <p>
+      I thrive in collaborative environments, actively contributing to clubs and technical events, and I continually seek to expand my skillset. My interests include problem-solving, building intelligent systems, and developing scalable web applications.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>C++</span>
+      <span>Python</span>
+      <span>SQL</span>
+      <span>Java</span>
+      <span>JavaScript</span>
+      <span>HTML/CSS</span>
+      <span>Bootstrap</span>
+      <span>React</span>
+      <span>NodeJS</span>
+      <span>MongoDB</span>
+      <span>MySQL</span>
+      <span>PostgreSQL</span>
+      <span>Machine Learning</span>
+      <span>AWS Cloud</span>
+      <span>Docker</span>
+      <span>Problem Solving</span>
+      <span>Web Development</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Shop & Smile (MERN Stack Ecommerce)</h3>
+        <ul>
+          <li>Developed a full-featured ecommerce website using React, NodeJS, Bootstrap, and MongoDB.</li>
+          <li>Created responsive UIs and RESTful APIs to enable seamless online shopping.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <h3>Food Quality Monitoring System</h3>
+        <ul>
+          <li>Built a prototype using Arduino Uno, DHT-11, MQ3 sensor, and LED display to monitor food spoilage and track storage temperature.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <h3>Weather Application</h3>
+        <ul>
+          <li>Created a web app to fetch live weather data from OpenWeatherMap API using NodeJS, Express, and Bootstrap.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <h3>Online Coding Platform Database</h3>
+        <ul>
+          <li>Designed and normalized SQL databases for a coding platform, including ER diagrams and query optimizations.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <h2>Certifications</h2>
+    <div class="cert">
+      <strong>Supervised Machine Learning: Regression and Classification</strong><br>
+      DeepLearning.AI & Stanford University (Coursera, Mar 3, 2024)<br>
+      <a href="https://coursera.org/verify/9XA3R3MJEKD2" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+    <div class="cert">
+      <strong>Object Oriented Programming in Java</strong><br>
+      University of California San Diego (Coursera, Nov 24, 2023)<br>
+      <a href="https://coursera.org/verify/C3QYFKKY5PGM" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+    <div class="cert">
+      <strong>AWS Cloud Technical Essentials</strong><br>
+      Amazon Web Services (Coursera, Apr 3, 2025)<br>
+      <a href="https://coursera.org/verify/65XWAFNB9JBZ" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+    <div class="cert">
+      <strong>Unsupervised Learning, Recommenders, Reinforcement Learning</strong><br>
+      DeepLearning.AI & Stanford University (Coursera, Jan 16, 2025)<br>
+      <a href="https://coursera.org/verify/GZ0NKZD8II1T" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+    <div class="cert">
+      <strong>Advanced Learning Algorithms</strong><br>
+      DeepLearning.AI & Stanford University (Coursera, Jan 15, 2025)<br>
+      <a href="https://coursera.org/verify/846YLK0MDOP7" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+    <div class="cert">
+      <strong>Machine Learning Specialization (3 Courses Completed)</strong><br>
+      DeepLearning.AI & Stanford University (Coursera, Jan 16, 2025)<br>
+      <a href="https://coursera.org/verify/specialization/T138GVOAL6TP" target="_blank" rel="noopener noreferrer">View Certificate</a>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>All India Rank 7,123 in JEE Main</li>
+      <li>Secured TS EAMCET Rank 1,950</li>
+      <li>District-level chess - 2nd place</li>
+      <li>Event coordinator, Springspree'22; Executive member, Value Education Club</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: seepathiharish0105@gmail.com</p>
+    <p>Phone: +91-8008488946</p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/harishseepathi" target="_blank" rel="noopener noreferrer">linkedin.com/in/harishseepathi</a></p>
+    <p>GitHub: <a href="https://github.com/harishseepathi" target="_blank" rel="noopener noreferrer">github.com/harishseepathi</a></p>
+  </section>
+</div>
+
+<footer>
+  &copy; 2025 Harish Seepathi | Portfolio Website
+</footer>
+
+</body>
+</html>
